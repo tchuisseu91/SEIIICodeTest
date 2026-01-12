@@ -1,0 +1,6 @@
+@SEIIICodeTest.API_HostAddress = http://localhost:5274
+
+GET {{SEIIICodeTest.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

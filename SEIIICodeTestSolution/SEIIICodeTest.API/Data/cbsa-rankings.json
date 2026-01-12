@@ -1,0 +1,82 @@
+[
+  {
+    "id": "b8a2a6d7-9a08-4c7f-b0e2-5d69f8bb2f2b",
+    "cbsaCode": "35620",
+    "name": "New York-Newark-Jersey City, NY-NJ-PA",
+    "rank": 1,
+    "yoyChange": 100020,
+    "percentChange": 1.2
+  },
+  {
+    "id": "2f1c9d2b-3d43-4b8c-a5d6-4d4f8b2d91f9",
+    "cbsaCode": "31080",
+    "name": "Los Angeles-Long Beach-Anaheim, CA",
+    "rank": 2,
+    "yoyChange": 77201,
+    "percentChange": 0.8
+  },
+  {
+    "id": "1b1d7c59-efb7-4d2e-bec8-64b9a83f6f9d",
+    "cbsaCode": "16980",
+    "name": "Chicago-Naperville-Elgin, IL-IN-WI",
+    "rank": 3,
+    "yoyChange": 45000,
+    "percentChange": 0.5
+  },
+  {
+    "id": "8d7e2bbf-0c2f-4f1d-bfd6-3d6de9b0a8c2",
+    "cbsaCode": "19100",
+    "name": "Dallas-Fort Worth-Arlington, TX",
+    "rank": 4,
+    "yoyChange": 40000,
+    "percentChange": 2.1
+  },
+  {
+    "id": "a2f89f1b-7d1f-48ee-a8d8-7d4b3cb0b5f4",
+    "cbsaCode": "33100",
+    "name": "Miami-Fort Lauderdale-Pompano Beach, FL",
+    "rank": 5,
+    "yoyChange": 35000,
+    "percentChange": 1.8
+  },
+  {
+    "id": "c3f6b4b7-4a7f-4c5d-8e2a-0c0dd7a59334",
+    "cbsaCode": "26420",
+    "name": "Houston-The Woodlands-Sugar Land, TX",
+    "rank": 6,
+    "yoyChange": 30000,
+    "percentChange": 0.2
+  },
+  {
+    "id": "d9b8f6c1-6d21-4d5a-a5a7-9d32e6dc5f37",
+    "cbsaCode": "47900",
+    "name": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+    "rank": 7,
+    "yoyChange": 25000,
+    "percentChange": 1.0
+  },
+  {
+    "id": "e34c2e10-45b2-4ad5-9c9a-1d7b8f7b0b83",
+    "cbsaCode": "37980",
+    "name": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+    "rank": 8,
+    "yoyChange": 20000,
+    "percentChange": 0.3
+  },
+  {
+    "id": "f5c0a91a-5b33-4bdf-a6b1-77c0b73b8b52",
+    "cbsaCode": "14460",
+    "name": "Boston-Cambridge-Newton, MA-NH",
+    "rank": 9,
+    "yoyChange": 15000,
+    "percentChange": 2.6
+  },
+  {
+    "id": "0a7b0f7a-2d76-4c4f-8d4a-1f8b1d8b3c3a",
+    "cbsaCode": "41860",
+    "name": "San Francisco-Oakland-Berkeley, CA",
+    "rank": 10,
+    "yoyChange": 10000,
+    "percentChange": 1.5
+  }
+]

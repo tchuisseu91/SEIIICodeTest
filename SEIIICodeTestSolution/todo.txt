@@ -1,0 +1,10 @@
+- Add tests for the Context
+- Add unit tests for `FileDataSeeder
+- introduce a Mapping Layer to avoid exposing the Domain Model directly
+- introducing Serilog for better logging capabilities
+- introduce configuration management using appsettings.json
+- implement authentication and authorization using ASP.NET Core Identity
+- improve error handling and logging throughout the application
+- implement integration tests for the controllers
+- add health checks for monitoring application status
+- implement rate limiting to prevent abuse of the API

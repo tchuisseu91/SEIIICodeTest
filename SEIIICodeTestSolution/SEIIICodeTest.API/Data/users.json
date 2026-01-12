@@ -1,0 +1,60 @@
+[
+  {
+    "id": "b2ad0f61-21f4-4d2b-bb1a-3d33c8e4c1aa",
+    "email": "alex.taylor@example.com",
+    "displayName": "Alex Taylor",
+    "selectedProjects": [
+      {
+        "projectId": "6c7c0b2a-2bcb-4c44-9c8d-4b6f40c0de19",
+        "name": "Metro 6",
+        "startDate": "2024-02-01"
+      },
+      {
+        "projectId": "8b3d3a0c-25bb-4b90-8c8f-9d97d7d72b1d",
+        "name": "Site Discovery",
+        "startDate": "2024-07-15"
+      }
+    ],
+    "savedSites": [
+      {
+        "siteId": "f1c1c0f0-7b4f-4b41-9bdf-3fcb4f3f5c11",
+        "name": "Downtown Office Cluster",
+        "cbsaCode": "35620",
+        "notes": "High footfall corridor"
+      },
+      {
+        "siteId": "e72f2f9f-9d80-4a7f-9f0b-2b7c6c2aef19",
+        "name": "Suburban Retail Strip",
+        "cbsaCode": "19100",
+        "notes": "Strong YoY rank movement"
+      }
+    ]
+  },
+  {
+    "id": "8b4b4b15-3d3d-4b4a-8c8a-1a1a1a1a1a1a",
+    "email": "jamie.chen@example.com",
+    "displayName": "Jamie Chen",
+    "selectedProjects": [
+      {
+        "projectId": "11111111-2222-3333-4444-555555555555",
+        "name": "New School",
+        "startDate": "2023-11-10"
+      }
+    ],
+    "savedSites": [
+      {
+        "siteId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+        "name": "Harbor Tech Park",
+        "cbsaCode": "41860",
+        "notes": "Watch negative percent change"
+      }
+    ]
+  },
+  {
+    "id": "c0ffee00-1234-5678-9abc-def012345678",
+    "email": "sam.patel@example.com",
+    "displayName": "Sam Patel",
+    "selectedProjects": [],
+    "savedSites": []
+  }
+]
